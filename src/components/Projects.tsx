@@ -88,7 +88,7 @@ const Projects = () => {
         'React',
       ],
       liveLink: 'https://swapnilsahare.in',
-      githubLink: 'https://github.com/SwapnilSahare45/portfolio',
+      githubLink: 'https://github.com/SwapnilSahare45/portfolio-v2',
       features: [
         'Smooth scroll animations and interactive 3D card effects',
         'Fully responsive design with modern UI/UX principles',
