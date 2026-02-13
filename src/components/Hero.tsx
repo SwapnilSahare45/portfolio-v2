@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { ArrowDownRightIcon } from '@heroicons/react/16/solid';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import Image from 'next/image';
+import Link from 'next/link';
 import { MouseEvent } from 'react';
 
 const Hero = () => {
@@ -86,14 +87,22 @@ const Hero = () => {
               and delivering exceptional user experiences. Currently seeking new
               opportunities to create something amazing.
             </p>
-            <motion.button
-              className="px-6 md:px-8 py-3 md:py-4 bg-caramel text-xs md:text-sm uppercase text-cream rounded-full inline-flex items-center gap-2"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
+            <Link
+              href={
+                'https://drive.google.com/uc?export=download&id=1-WNXH7t-zimeRIEZL43JtcNfClLQZTp7'
+              }
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              <span>Resume</span>
-              <FontAwesomeIcon icon={faDownload} className="w-3 h-3" />
-            </motion.button>
+              <motion.button
+                className="px-6 md:px-8 py-3 md:py-4 bg-caramel text-xs md:text-sm uppercase text-cream rounded-full inline-flex items-center gap-2"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <span>Resume</span>
+                <FontAwesomeIcon icon={faDownload} className="w-3 h-3" />
+              </motion.button>
+            </Link>
           </motion.div>
 
           <motion.div
